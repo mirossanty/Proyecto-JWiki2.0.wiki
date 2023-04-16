@@ -1,8 +1,6 @@
 # Welcome to the Proyecto-JWiki2.0 wiki!
 
-## Links de descarga
-*  Papercut (sender emails from an application or web site during development) 
+### Nueva tabla en la base de datos  -  Lista Negra 
+![image](https://user-images.githubusercontent.com/88693548/232261166-ddc1c7a7-890a-40ce-a381-7093a68423ad.png)
 
-https://github.com/ChangemakerStudios/Papercut-SMTP/releases  -   Papercut.Smtp.Setup.exe
 
-Version 6.2.0 
